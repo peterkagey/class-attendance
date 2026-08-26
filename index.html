@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Student Tracker</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="top-half">
+  <h1>Students</h1>
+  <nav id="class-picker" aria-label="Classes"></nav>
+  <div id="sheet-wrapper">
+    <table id="sheet">
+      <thead id="sheet-head"></thead>
+      <tbody id="sheet-body"></tbody>
+    </table>
+  </div>
+</div>
+<div id="bottom-half">
+  <div id="bottom-left">
+    <img id="info-photo" alt="">
+    <div id="info-details">
+      <h2 id="info-name">Select a cell</h2>
+      <button type="button" id="info-email-button" hidden>Draft email</button>
+      <p><strong>Attendance:</strong> <span id="info-attendance">0/0 (0%)</span></p>
+      <ul id="info-notes"></ul>
+    </div>
+  </div>
+  <div id="bottom-middle"></div>
+  <div id="bottom-right"></div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
