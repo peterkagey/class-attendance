@@ -1,0 +1,207 @@
+{
+  "class": "SUBJ101",
+  "term": "F26",
+  "meetings": [
+    [
+      "W0Th",
+      "2026-08-20"
+    ],
+    [
+      "W1Tu",
+      "2026-08-25"
+    ],
+    [
+      "W1Th",
+      "2026-08-27"
+    ],
+    [
+      "W2Tu",
+      "2026-09-01"
+    ],
+    [
+      "W2Th",
+      "2026-09-03"
+    ],
+    [
+      "W3Tu",
+      "2026-09-08"
+    ],
+    [
+      "W3Th",
+      "2026-09-10"
+    ],
+    [
+      "W4Tu",
+      "2026-09-15"
+    ],
+    [
+      "W4Th",
+      "2026-09-17"
+    ],
+    [
+      "W5Tu",
+      "2026-09-22"
+    ],
+    [
+      "W5Th",
+      "2026-09-24"
+    ],
+    [
+      "W6Tu",
+      "2026-09-29"
+    ],
+    [
+      "W6Th",
+      "2026-10-01"
+    ],
+    [
+      "W7Tu",
+      "2026-10-06"
+    ],
+    [
+      "W7Th",
+      "2026-10-08"
+    ],
+    [
+      "W8Tu",
+      "2026-10-13"
+    ],
+    [
+      "W8Th",
+      "2026-10-15"
+    ],
+    [
+      "W9Tu",
+      "2026-10-20"
+    ],
+    [
+      "W9Th",
+      "2026-10-22"
+    ],
+    [
+      "W10Tu",
+      "2026-10-27"
+    ],
+    [
+      "W10Th",
+      "2026-10-29"
+    ],
+    [
+      "W11Tu",
+      "2026-11-03"
+    ],
+    [
+      "W11Th",
+      "2026-11-05"
+    ],
+    [
+      "W12Tu",
+      "2026-11-10"
+    ],
+    [
+      "W12Th",
+      "2026-11-12"
+    ],
+    [
+      "W13Tu",
+      "2026-11-17"
+    ],
+    [
+      "W13Th",
+      "2026-11-19"
+    ],
+    [
+      "W14Tu",
+      "2026-11-24"
+    ],
+    [
+      "W14Th",
+      "2026-11-26"
+    ],
+    [
+      "W15Tu",
+      "2026-12-01"
+    ],
+    [
+      "W15Th",
+      "2026-12-03"
+    ]
+  ],
+  "statuses": [
+    "Unknown",
+    "Present",
+    "Unexcused absence",
+    "Excused absence"
+  ],
+  "prompts": [
+    "How is your first day of classes going?"
+  ],
+  "students": [
+    {
+      "name": "John Doe",
+      "attendance": [
+        {
+          "status": 1,
+          "note": "It's good!"
+        },
+        {
+          "status": 0,
+          "note": ""
+        }
+      ],
+      "notes": [
+        "Likes pizza"
+      ],
+      "email": "johndoe@example.com",
+      "photo": "student_photos/placeholder.png",
+      "position": [
+        0.85,
+        0.45
+      ]
+    },
+    {
+      "name": "Brandon Flowers",
+      "attendance": [
+        {
+          "status": 3,
+          "note": "Emailed to say he got stuck in Utah"
+        },
+        {
+          "status": 0,
+          "note": ""
+        }
+      ],
+      "notes": [
+        "Lead singer of the Killers"
+      ],
+      "email": "brando@example.com",
+      "photo": "student_photos/placeholder.png",
+      "position": [
+        0.85,
+        0.45
+      ]
+    },
+    {
+      "name": "Mister Brightside",
+      "attendance": [
+        {
+          "status": 2,
+          "note": "I'm not convinced this student exists??"
+        },
+        {
+          "status": 0,
+          "note": ""
+        }
+      ],
+      "notes": [
+        "Has eager eyes!"
+      ],
+      "email": "mrbrightside@example.com",
+      "photo": "student_photos/placeholder.png",
+      "position": [
+        0.85,
+        0.45
+      ]
+    }
+  ]
+}
